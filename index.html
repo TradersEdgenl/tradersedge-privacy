@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EdgeBook — Privacy Policy</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    background: #0F172A;
+    color: #CBD5E1;
+    min-height: 100vh;
+    padding: 40px 20px;
+  }
+  .container {
+    max-width: 720px;
+    margin: 0 auto;
+    background: #1E293B;
+    border-radius: 16px;
+    padding: 48px;
+    border: 1px solid #334155;
+  }
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 32px;
+  }
+  .logo-icon {
+    width: 44px;
+    height: 44px;
+    background: #EA580C;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+  }
+  .logo-text { font-size: 18px; font-weight: 700; color: #F1F5F9; }
+  .logo-sub { font-size: 12px; color: #475569; }
+  h1 {
+    font-size: 26px;
+    font-weight: 700;
+    color: #F1F5F9;
+    margin-bottom: 6px;
+  }
+  .last-updated {
+    font-size: 12px;
+    color: #475569;
+    margin-bottom: 36px;
+  }
+  h2 {
+    font-size: 15px;
+    font-weight: 700;
+    color: #F1F5F9;
+    margin-top: 32px;
+    margin-bottom: 10px;
+    padding-left: 12px;
+    border-left: 3px solid #EA580C;
+  }
+  p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #94A3B8;
+    margin-bottom: 10px;
+  }
+  ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-bottom: 10px;
+  }
+  ul li {
+    font-size: 14px;
+    color: #94A3B8;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    line-height: 1.6;
+  }
+  ul li::before {
+    content: '→';
+    color: #EA580C;
+    font-weight: 700;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+  .highlight {
+    background: rgba(234,88,12,0.08);
+    border: 1px solid rgba(234,88,12,0.2);
+    border-radius: 8px;
+    padding: 14px 16px;
+    margin: 12px 0;
+    font-size: 13px;
+    color: #CBD5E1;
+    line-height: 1.6;
+  }
+  .third-party {
+    background: #0F172A;
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin: 6px 0;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .tp-badge {
+    background: #1E293B;
+    border: 1px solid #334155;
+    border-radius: 5px;
+    padding: 2px 8px;
+    font-size: 11px;
+    font-weight: 700;
+    color: #64748B;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+  .tp-text { font-size: 13px; color: #94A3B8; line-height: 1.6; }
+  .permission-item {
+    background: #0F172A;
+    border-radius: 8px;
+    padding: 10px 14px;
+    margin: 5px 0;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .perm-name {
+    font-size: 12px;
+    font-weight: 700;
+    color: #EA580C;
+    font-family: monospace;
+    flex-shrink: 0;
+    padding-top: 1px;
+    min-width: 120px;
+  }
+  .perm-desc { font-size: 13px; color: #94A3B8; line-height: 1.5; }
+  .contact-box {
+    background: #0F172A;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 12px;
+    text-align: center;
+  }
+  .contact-box a {
+    color: #EA580C;
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .contact-box a:hover { text-decoration: underline; }
+  .contact-name { font-size: 15px; font-weight: 700; color: #F1F5F9; margin-bottom: 6px; }
+  .contact-details { font-size: 13px; color: #64748B; line-height: 1.8; }
+  .divider { height: 1px; background: #334155; margin: 32px 0; }
+  .footer {
+    text-align: center;
+    font-size: 11px;
+    color: #334155;
+    margin-top: 32px;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <div class="logo">
+    <div class="logo-icon">📊</div>
+    <div>
+      <div class="logo-text">EdgeBook</div>
+      <div class="logo-sub">by TradersEdge.nl</div>
+    </div>
+  </div>
+
+  <h1>Privacy Policy</h1>
+  <div class="last-updated">Last updated: June 2026</div>
+
+  <h2>1. Introduction</h2>
+  <p>EdgeBook ("we", "our", "the extension") is a Chrome extension developed by TradersEdge (tradersedge.nl). This policy explains what data we collect, how we use it, and your rights as a user.</p>
+
+  <h2>2. Data We Collect</h2>
+  <p>The extension collects the following data:</p>
+  <ul>
+    <li>Email address and account information (via login)</li>
+    <li>API authentication token (stored locally in Chrome storage)</li>
+    <li>Trade data captured from TradingView and Ufunded (entry price, stop loss, take profit, direction, ticker, timestamps)</li>
+    <li>Screenshots of trading charts (generated at the moment of capture)</li>
+    <li>Extension settings and preferences (stored locally on your device)</li>
+  </ul>
+
+  <h2>3. How We Use Your Data</h2>
+  <p>Your data is used exclusively to:</p>
+  <ul>
+    <li>Authenticate you with your EdgeBook account</li>
+    <li>Store and display your personal trading journal</li>
+    <li>Generate personal performance statistics and analytics</li>
+    <li>Synchronize your settings across sessions</li>
+  </ul>
+
+  <h2>4. Data Sharing</h2>
+  <div class="highlight">We do not sell your personal data. We work with the following third-party services to operate the extension:</div>
+  <div class="third-party">
+    <span class="tp-badge">Base44</span>
+    <div class="tp-text">Application hosting and database storage. Trade data and account information is stored on Base44 infrastructure (base44.app). Only data necessary for your journal is shared.</div>
+  </div>
+  <div class="third-party">
+    <span class="tp-badge">Resend</span>
+    <div class="tp-text">Email delivery for newsletter and account notifications. Only your email address is shared with Resend for this purpose (resend.com).</div>
+  </div>
+
+  <h2>5. Data Storage and Retention</h2>
+  <ul>
+    <li>Data is stored securely on Base44 infrastructure</li>
+    <li>Screenshots are stored and linked to your trade journal entries</li>
+    <li>You can delete your data at any time via your account settings or by contacting us</li>
+    <li>We retain your data for as long as your account is active</li>
+    <li>Upon account deletion, all personal data is permanently removed</li>
+  </ul>
+
+  <h2>6. Local Storage</h2>
+  <p>The extension stores the following data locally in Chrome storage on your device:</p>
+  <ul>
+    <li>Your API key (used to authenticate with EdgeBook)</li>
+    <li>Extension preferences (modifier key setting, last captured trade)</li>
+  </ul>
+  <div class="highlight">This locally stored data never leaves your device unless explicitly sent to EdgeBook via the save function.</div>
+
+  <h2>7. Chrome Permissions</h2>
+  <p>The extension requires the following Chrome permissions:</p>
+  <div class="permission-item">
+    <span class="perm-name">activeTab / tabs</span>
+    <div class="perm-desc">To capture a screenshot of the current trading chart at the moment you log a trade.</div>
+  </div>
+  <div class="permission-item">
+    <span class="perm-name">storage</span>
+    <div class="perm-desc">To save your API key and extension settings locally on your device.</div>
+  </div>
+  <div class="permission-item">
+    <span class="perm-name">scripting</span>
+    <div class="perm-desc">To read trade data (entry, stop loss, take profit) from the TradingView and Ufunded interface.</div>
+  </div>
+  <p style="margin-top:12px;">No browsing history or data from other websites is ever collected.</p>
+
+  <h2>8. Your Rights</h2>
+  <p>You have the right to:</p>
+  <ul>
+    <li>Access your personal data at any time</li>
+    <li>Correct inaccurate or incomplete data</li>
+    <li>Request permanent deletion of your data</li>
+    <li>Withdraw consent and unsubscribe from communications at any time</li>
+  </ul>
+  <p>To exercise any of these rights, contact us at <a href="mailto:info@tradersedge.nl" style="color:#EA580C;">info@tradersedge.nl</a>.</p>
+
+  <h2>9. Contact</h2>
+  <div class="contact-box">
+    <div class="contact-name">TradersEdge</div>
+    <div class="contact-details">
+      <a href="mailto:info@tradersedge.nl">info@tradersedge.nl</a><br>
+      <a href="https://tradersedge.nl" target="_blank">tradersedge.nl</a>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+  <div class="footer">© 2026 TradersEdge. All rights reserved.</div>
+
+</div>
+</body>
+</html>
